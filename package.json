@@ -1,0 +1,29 @@
+{
+  "name": "plataforma-de-orientaci-n-y-petici-nes-ciudadanas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+  "start": "node server.js",
+  "dev": "node server.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enilsoncontrera9/Plataforma-de-orientaci-n-y-petici-nes-ciudadanas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/enilsoncontrera9/Plataforma-de-orientaci-n-y-petici-nes-ciudadanas/issues"
+  },
+  "homepage": "https://github.com/enilsoncontrera9/Plataforma-de-orientaci-n-y-petici-nes-ciudadanas#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
